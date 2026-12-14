@@ -1,66 +1,30 @@
-<!--título-->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h1   <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=FF5E99&center=true&width=435&lines=Hello+World;Welcome+to+my+GitHub!;Aspiring+Developer" alt="Typing SVG" /></h1></summary>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F3A5F,50:2563EB,100:38BDF8&height=150&section=header&text=Luiz%20Artur&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Campina%20Grande%2C%20PB&descAlignY=66&descSize=16" alt="Luiz Artur" />
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=900&color=2563EB&center=true&vCenter=true&width=560&lines=Passei+2+anos+no+telefone+resolvendo+problema;Agora+quero+construir+a+ferramenta;S%C3%B3+fa%C3%A7o+projeto+que+eu+uso+de+verdade" alt="Passei 2 anos no telefone resolvendo problema. Agora quero construir a ferramenta." />
+</a>
+
 </div>
 
-<!-- Presentation -->
-</p>
+Oi! Sou o Luiz Artur. Trabalhei mais de 2 anos atendendo cliente por telefone, e foi durante os atendimentos que eu percebi que queria trabalhar com tecnologia de verdade, não só falar dela.
 
-  - Hi 👋, I'm Luiz! A passionate Data Science student from Brazil.
+Estou cursando Ciência da Computação na UEPB e Inteligência Artificial na Gran. Meu objetivo é entrar na área de software como desenvolvedor júnior, e o caminho que escolhi foi simples: aprender fazendo projeto que resolve problema meu. Se eu não uso, não continuo.
 
-  - 🌱 I’m currently studying Data Science and Computer Science at Unifacisa
+### O que eu já construí
 
-  - 🔭 I am looking for my first job opportunity. My dream is to one day work with AI and Machine Learning.
-</p>
+- 🩺 **[Lab de Suporte](https://github.com/luiiz2/lab-suporte)** — app de celular que guia o diagnóstico de suporte técnico e já deixa o chamado pronto com a solução. [Está no ar aqui](https://luiiz2.github.io/lab-suporte/).
+- 🎨 **[Paula Personalizados 3D](https://github.com/luiiz2/paula-personalizados-3d)** — página comercial do negócio da minha mãe, em React e TypeScript, com testes automatizados.
+- 📚 **[Orbia](https://github.com/luiiz2/orbia)** — plataforma offline pra organizar minhas aulas de concurso e retomar o vídeo exatamente de onde parei.
+- 🤖 **[Agent Gateway](https://github.com/luiiz2/simulacao-hermes-agent)** — experimento ligando agente de IA ao Telegram e Instagram.
 
-<!-- Dropdown -->
-<details>
-  <summary>👨‍💻 More about me</summary>
+### Com o que eu trabalho
 
-  - 💬 I am 19 years old, currently living in Brazil. I have fluency in English and have experience with SQL, Python and C. I started studyng programming in 2022, I entered college for computer science in 2024, which helped me develop important skills such as creativity communication, marketing, analytical capability, community.
+TypeScript, React, JavaScript, Python, SQL, HTML, CSS, Git e Linux básico. No momento estou estudando APIs REST, Docker e banco de dados, porque é o que falta pra fechar meu perfil de júnior.
 
-  - ⚡ I enjoy reading, whether it's a good book, manga, or comics, as well as watching movies and playing games! I believe that our personal interests contribute to a more refined perception of things and problem-solving. \o/
-</details>
+📍 Campina Grande, PB · 💼 [LinkedIn](https://www.linkedin.com/in/luizartur20)
 
-<!-- Links -->
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mluiiz_/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luiz-artur-conceição-43b1ab1ba/)
-
-<!-- GithubStats -->
-![VariableBee GitHub stats](https://github-readme-stats.vercel.app/api?username=luiiz2&show_icons=true&theme=github_dark)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=luiiz2&layout=compact&theme=github_dark)
-
-<!-- Portfolio -->
-## Portfolio:
-
-<!-- GIF -->
-<p align="left">
-  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/0c7eb6ed-663b-4ce4-bfbd-18239a38ba1b" width="1000">
-</p>
-
-## 🔥 Skills
-<!-- Skills: Programming Languages -->
-  <div style="flex-basis: 48%;">
-    <h3>Programming Languages</h3>
-    <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-    <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-    <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-    <img align="center" alt="Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-    <img align="center" alt="C" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg">
-  </div>
-  
-  <!-- Skills: Tools & Frameworks -->
-  <div style="flex-basis: 48%;">
-    <h3>Tools & Frameworks</h3>
-    <img align="center" alt="VScode" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg">
-    <img align="center" alt="Jupyter" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg">
-    <img align="center" alt="Chris-AWS" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
-  </div>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/bornmay/bornmay/Update/svg/Bottom.svg" />
-</p>
-
-
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:2563EB,100:1F3A5F&height=90&section=footer" alt="" />
+</div>
