@@ -20,7 +20,7 @@
 
 **Luiz Artur** — estudante de **Ciência da Computação (UEPB)** e **Inteligência Artificial (Gran)**, focado em desenvolvimento de software.
 
-Passei 2 anos no suporte de TI resolvendo problemas reais no dia a dia — foi durante os atendimentos que decidi sair do papel de quem só opera ferramentas para construir o software de ponta a ponta.
+Passei 2 anos como atendente de telemarkting resolvendo problemas — foi durante os atendimentos que decidi sair para construir o software de ponta a ponta.
 
 Atualmente estou aprofundando **APIs REST, Docker e bancos de dados**, enquanto evoluo projetos práticos em **TypeScript, React, Node.js e Python**.
 
