@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Luiz Artur — Desenvolvimento de Software">
+  <title>Luiz Artur — Desenvolvimento de Software</title>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05070b" />
+      <stop offset="50%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+
+    <radialGradient id="glowLeft" cx="18%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16" />
+      <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="84%" cy="85%" r="52%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.14" />
+      <stop offset="60%" stop-color="#818cf8" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35" />
+      <stop offset="45%" stop-color="#30363d" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.3" />
+    </linearGradient>
+
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.12" />
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.03" />
+    </linearGradient>
+
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.03" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.06" />
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="70%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#dbeafe" />
+    </linearGradient>
+
+    <linearGradient id="topHighlight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="30%" stop-color="#38bdf8" stop-opacity="0.55" />
+      <stop offset="70%" stop-color="#818cf8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#94a3b8" fill-opacity="0.14" />
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="218" rx="16" ry="16" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+    .blink {
+      animation: blink 1.15s steps(1, end) infinite;
+    }
+    .pulse-dot {
+      animation: pulseDot 2.4s ease-in-out infinite;
+    }
+    @keyframes blink {
+      0%, 52% { opacity: 1; }
+      53%, 100% { opacity: 0; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base dark card -->
+    <rect x="0" y="0" width="900" height="220" fill="url(#bg)" />
+    <rect x="0" y="0" width="900" height="220" fill="url(#dotGrid)" />
+    <rect x="0" y="0" width="900" height="220" fill="url(#glowLeft)" />
+    <rect x="0" y="0" width="900" height="220" fill="url(#glowRight)" />
+
+    <!-- Subtle top sheen line -->
+    <rect x="120" y="1" width="660" height="1.5" fill="url(#topHighlight)" />
+
+    <!-- Subtle animated bottom waves -->
+    <path fill="url(#wave1)" d="M0 175 Q 225 148 450 172 T 900 162 L 900 220 L 0 220 Z">
+      <animate
+        attributeName="d"
+        dur="14s"
+        repeatCount="indefinite"
+        values="M0 175 Q 225 148 450 172 T 900 162 L 900 220 L 0 220 Z;
+                M0 168 Q 225 186 450 160 T 900 176 L 900 220 L 0 220 Z;
+                M0 175 Q 225 148 450 172 T 900 162 L 900 220 L 0 220 Z" />
+    </path>
+    <path fill="url(#wave2)" d="M0 188 Q 240 202 480 180 T 900 186 L 900 220 L 0 220 Z">
+      <animate
+        attributeName="d"
+        dur="18s"
+        repeatCount="indefinite"
+        values="M0 188 Q 240 202 480 180 T 900 186 L 900 220 L 0 220 Z;
+                M0 182 Q 240 166 480 192 T 900 176 L 900 220 L 0 220 Z;
+                M0 188 Q 240 202 480 180 T 900 186 L 900 220 L 0 220 Z" />
+    </path>
+
+    <!-- Terminal header bar chrome -->
+    <g transform="translate(26, 24)">
+      <circle cx="0" cy="0" r="4.5" fill="#30363d" />
+      <circle cx="15" cy="0" r="4.5" fill="#30363d" />
+      <circle cx="30" cy="0" r="4.5" fill="#30363d" />
+      <text x="48" y="4" class="mono" font-size="11.5" fill="#64748b" letter-spacing="0.4">~/luiiz2/README.md</text>
+    </g>
+
+    <!-- Top-right subtle availability/status pill -->
+    <g transform="translate(700, 14)">
+      <rect x="0" y="0" width="176" height="24" rx="12" fill="#0f172a" fill-opacity="0.88" stroke="#1e293b" stroke-width="1" />
+      <circle cx="15" cy="12" r="3.5" fill="#22c55e" class="pulse-dot" />
+      <text x="27" y="15.8" class="mono" font-size="11" fill="#e2e8f0">disponível · dev jr</text>
+    </g>
+
+    <!-- Center hero typography -->
+    <g text-anchor="middle">
+      <text x="450" y="72" class="mono" font-size="12.5" fill="#38bdf8" letter-spacing="2.4">&lt;/&gt; DESENVOLVIMENTO DE SOFTWARE</text>
+
+      <text x="450" y="129" class="sans" font-size="56" font-weight="800" letter-spacing="-1.2" fill="url(#titleGrad)">luiz artur<tspan fill="#38bdf8">.</tspan></text>
+
+      <text x="454" y="162" class="mono" font-size="14" fill="#94a3b8" letter-spacing="0.8">TypeScript · React · Node.js · Python<tspan fill="#38bdf8" class="blink"> _</tspan></text>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="898" height="218" rx="16" ry="16" fill="none" stroke="url(#borderGrad)" stroke-width="1.2" />
+</svg>

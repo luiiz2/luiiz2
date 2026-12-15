@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,55:111827,100:374151&height=190&section=header&text=luiz%20artur.&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=desenvolvimento%20de%20software%20%3C%2F%3E&descAlignY=62&descSize=17" alt="Luiz Artur — Desenvolvimento de Software" />
+<p>
+  <img src="./assets/banner.svg" alt="Luiz Artur — Desenvolvimento de Software" width="100%" />
+</p>
 
-<a href="https://www.linkedin.com/in/luizartur20">
-  <img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3aDIuNzd6Ii8%2BPC9zdmc%2B&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://luiz-artur.vercel.app">
-  <img src="https://img.shields.io/badge/PORTF%C3%93LIO-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" />
-</a>
-<img src="https://img.shields.io/badge/CAMPINA%20GRANDE%2C%20PB-000000?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Campina Grande, PB" />
+<p>
+  <a href="https://www.linkedin.com/in/luizartur20"><img src="https://img.shields.io/badge/LINKEDIN-161b22?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4YmRmOCI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D&logoColor=38bdf8" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://luiz-artur.vercel.app"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-161b22?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="Portfólio" /></a>&nbsp;
+  <img src="https://img.shields.io/badge/CAMPINA%20GRANDE%2C%20PB-161b22?style=for-the-badge&logo=googlemaps&logoColor=38bdf8" alt="Campina Grande, PB" />
+</p>
 
 </div>
 
@@ -46,8 +46,8 @@ lab-suporte/   paula-personalizados-3d/   orbia/   simulacao-hermes-agent/
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luiiz2&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&locale=pt-br&hide=jupyter%20notebook,powershell" alt="Linguagens mais usadas" />
-<img height="165" src="https://streak-stats.demolab.com?user=luiiz2&theme=dark&hide_border=true&background=0d1117&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&locale=pt_BR" alt="Sequência de contribuições" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luiiz2&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9&locale=pt-br&hide=jupyter%20notebook,powershell" alt="Linguagens mais usadas" />
+<img height="165" src="https://streak-stats.demolab.com?user=luiiz2&theme=dark&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&locale=pt_BR" alt="Sequência de contribuições" />
 
 </div>
 
