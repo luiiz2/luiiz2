@@ -58,9 +58,3 @@ Meu objetivo é simples: escrever código limpo, criar software confiável que e
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=luiiz2&theme=dark&hide_border=true&background=161b22&stroke=30363d&ring=8b949e&fire=c9d1d9&currStreakNum=e6edf3&sideNums=c9d1d9&currStreakLabel=8b949e&sideLabels=8b949e&dates=6e7681&locale=pt_BR" alt="Sequência de contribuições" />
 </p>
-
-<h2 align="center">📈 Activity Graph</h2>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=luiiz2&theme=github_dark" alt="Gráfico de contribuições no GitHub" width="92%" />
-</p>
